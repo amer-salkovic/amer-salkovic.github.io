@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111615">
   <meta name="description" content="Amer Salković, a second-year IT student in Novi Pazar focused on backend development. Explore Python, FastAPI, PostgreSQL and frontend projects.">
-  <meta property="og:title" content="Amer Salković — IT student & developer">
-  <meta property="og:description" content="A student focused on backend development. Projects, studies and a CV.">
+  <meta property="og:title" content="Amer Salković — Backend-focused IT student">
+  <meta property="og:description" content="Backend-focused IT student in Novi Pazar. Explore a FastAPI product API, a published webcam application, source code and CV.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://amer-salkovic.github.io/">
   <link rel="canonical" href="https://amer-salkovic.github.io/">
-  <title>Amer Salković — IT student & developer</title>
+  <title>Amer Salković — Backend-focused IT student</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -26,44 +26,46 @@
     <a class="header-cv" href="assets/amer-salkovic-cv.pdf" download>Download CV</a>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero wrap" id="top" aria-labelledby="name">
       <div class="hero-name">
         <p class="eyebrow location">Novi Pazar, Serbia</p>
         <h1 id="name">Amer<br><em>Salković.</em></h1>
-        <p class="name-note">Student. Learning through projects.</p>
+        <p class="name-note">IT student · Alfa BK University</p>
       </div>
       <div class="hero-intro">
-        <p class="eyebrow">A little about me</p>
-        <p class="intro-heading">An IT student focused on <span>backend development.</span></p>
-        <p class="intro-copy">I’m in my second year at Alfa BK University. I’m currently building a POS backend with Python, FastAPI and PostgreSQL, alongside my frontend practice projects.</p>
+        <p class="eyebrow">Seeking a software internship</p>
+        <p class="intro-heading">Backend-focused<br><span>IT student.</span></p>
+        <p class="intro-copy">I’m in my second year at Alfa BK University. I’m building a product API with Python, FastAPI and PostgreSQL, and have published a webcam application that runs in the browser.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button primary" href="#projects">View projects</a>
           <a class="button secondary" href="assets/amer-salkovic-cv.pdf" download>Download CV</a>
         </div>
-        <p class="internship-note">Looking for my first software development internship.</p>
+        <p class="internship-note">Novi Pazar, Serbia · Looking for my first internship.</p>
+        <a class="text-link profile-link" href="https://github.com/amer-salkovic" target="_blank" rel="noopener noreferrer">GitHub profile<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
     </section>
 
     <section class="projects wrap section" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
         <p class="eyebrow">Selected work</p>
-        <h2 id="projects-title">Learning, put into practice.</h2>
-        <p>A product API, a webcam project and two frontend applications.</p>
+        <h2 id="projects-title">Projects you can inspect.</h2>
+        <p>Backend work in progress and a published browser application. Explore the implementation or try the demo.</p>
+        <a class="demo-shortcut" href="#expression-title">Looking for the live app? Face Emotion Detection</a>
       </div>
 
       <article class="featured-project" aria-labelledby="pos-title">
         <div class="project-story">
           <p class="project-kind">Backend <span class="status">In development</span></p>
           <h3 id="pos-title">POS Backend</h3>
-          <p>A FastAPI and PostgreSQL project for managing products: add a product, find it by name, change its price or delete it.</p>
+          <p>A product-management API for a point-of-sale project. It supports creating products, finding them by name, updating prices and deleting records.</p>
           <ul class="project-details">
-            <li>Request validation with Pydantic</li>
-            <li>Parameterized SQL queries through psycopg</li>
-            <li>HTTP 404 responses for missing products</li>
+            <li>Pydantic rejects invalid prices and stock values</li>
+            <li>Parameterized SQL keeps input separate from queries</li>
+            <li>Missing products return explicit HTTP 404 responses</li>
           </ul>
           <ul class="tags" aria-label="POS technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li></ul>
-          <a class="text-link" href="https://github.com/amer-salkovic/pos-backend" target="_blank" rel="noopener noreferrer">View repository<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="text-link" href="https://github.com/amer-salkovic/pos-backend" target="_blank" rel="noopener noreferrer">View code on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
           <p class="project-note">Database setup and automated tests are still to be added.</p>
         </div>
         <div class="api-panel" aria-label="Implemented product API routes">
@@ -77,28 +79,49 @@
       </article>
 
       <article class="face-project" aria-labelledby="expression-title">
-        <div><p class="eyebrow">Computer vision / Browser application</p><h3 id="expression-title">Face Emotion Detection</h3><ul class="tags" aria-label="Face Emotion Detection technologies"><li>Next.js</li><li>TypeScript</li><li>face-api.js</li></ul></div>
-        <div>
-          <p>A webcam application that detects a face and displays the model’s predicted facial-expression label and score. A button starts the analysis, which runs in the browser using pretrained face-api.js models. These labels describe visible expressions and do not determine a person’s actual emotions.</p>
-          <a class="text-link" href="https://github.com/amer-salkovic/face-emotion-detection" target="_blank" rel="noopener noreferrer">View repository<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="text-link" href="https://face-emotion-detection-three.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo<span class="sr-only"> (opens in a new tab)</span></a>
+        <div class="face-story">
+          <p class="project-kind">Browser application <span class="status">Published demo</span></p>
+          <h3 id="expression-title" tabindex="-1">Face Emotion Detection</h3>
+          <p>A webcam demo that classifies a visible facial expression. Open the app, allow camera access and select Initialize Scan to analyze a frame.</p>
+          <ul class="project-details">
+            <li>Connects the webcam to a React interface</li>
+            <li>Loads pretrained face-api.js models and runs analysis in the browser</li>
+            <li>Displays the highest-scoring expression or a no-face error</li>
+          </ul>
+          <ul class="tags" aria-label="Face Emotion Detection technologies"><li>Next.js</li><li>TypeScript</li><li>face-api.js</li></ul>
+          <div class="project-actions">
+            <a class="button primary" href="https://face-emotion-detection-three.vercel.app/" target="_blank" rel="noopener noreferrer">Open Live Demo<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://github.com/amer-salkovic/face-emotion-detection" target="_blank" rel="noopener noreferrer">View code on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <p class="demo-note">Camera permission required. Model files need an internet connection.</p>
         </div>
+        <aside class="implementation" aria-label="How the webcam application works">
+          <p class="eyebrow">Inside the application</p>
+          <h4>From frame to classification.</h4>
+          <dl>
+            <div><dt>Capture</dt><dd>The browser requests a webcam feed through getUserMedia.</dd></div>
+            <div><dt>Analyze</dt><dd>A button triggers face detection and expression classification on the current frame.</dd></div>
+            <div><dt>Display</dt><dd>The interface shows the predicted label and model score.</dd></div>
+          </dl>
+          <p class="limitation"><strong>What the result means</strong><br>The model classifies visible facial expressions. It does not determine a person’s actual emotions or mental state.</p>
+        </aside>
       </article>
 
+      <p class="practice-heading">Earlier frontend projects</p>
       <div class="other-projects">
         <article class="small-project" aria-labelledby="movie-title">
           <p class="project-kind">Frontend / API integration</p>
           <h3 id="movie-title">Movie Finder</h3>
           <p>Search movies by title and year using the OMDb API. Recent searches are saved in the browser with localStorage.</p>
           <ul class="tags" aria-label="Movie Finder technologies"><li>TypeScript</li><li>OMDb API</li><li>localStorage</li></ul>
-          <a class="text-link" href="https://github.com/amer-salkovic/Movie-app2" target="_blank" rel="noopener noreferrer">View repository<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="text-link" href="https://github.com/amer-salkovic/Movie-app2" target="_blank" rel="noopener noreferrer">View code on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
         </article>
         <article class="small-project" aria-labelledby="weather-title">
           <p class="project-kind">Frontend / API integration</p>
           <h3 id="weather-title">Weather App</h3>
           <p>Look up a city and see its current weather conditions, using data from OpenWeather in a Next.js application.</p>
           <ul class="tags" aria-label="Weather App technologies"><li>Next.js</li><li>TypeScript</li><li>OpenWeather</li></ul>
-          <a class="text-link" href="https://github.com/amer-salkovic/Weather-App2" target="_blank" rel="noopener noreferrer">View repository<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="text-link" href="https://github.com/amer-salkovic/Weather-App2" target="_blank" rel="noopener noreferrer">View code on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
         </article>
       </div>
 
@@ -107,7 +130,7 @@
     <section class="about wrap section" id="about" aria-labelledby="about-title">
       <div class="about-story">
         <p class="eyebrow">About & studies</p>
-        <h2 id="about-title">From the interface<br>to the database.</h2>
+        <h2 id="about-title">A frontend start.<br>A backend focus.</h2>
         <p>I started with frontend practice projects using TypeScript, React and Next.js. I’m now spending more time on APIs and relational databases through my POS project.</p>
         <p>I’m looking for a first internship where I can learn from a team and contribute to real projects.</p>
         <div class="education">
